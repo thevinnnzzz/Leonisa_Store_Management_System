@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4f46e5;
+  --color-primary-hover: #4338ca;
+  --color-bg-light: #f9fafb;
+  --color-bg-dark: #030712;
+  --color-card-light: #ffffff;
+  --color-card-dark: #1f2937;
+  --color-text-light: #1f2937;
+  --color-text-dark: #f9fafb;
+  --color-border-light: #f1f5f9;
+  --color-border-dark: #374151;
+}
+
+/* Custom styles that might not be easily utility-based or are reused many times */
+@layer components {
+  .badge {
+    @apply px-3 py-1 rounded-lg text-[0.7rem] font-extrabold uppercase;
+  }
+}
